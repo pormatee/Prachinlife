@@ -4,15 +4,15 @@
     "bigc": {
       "status": "stale",
       "record_count": 6,
-      "last_attempt_at": "2026-12-04T11:27:04.142903+00:00",
+      "last_attempt_at": "2026-12-05T04:06:26.552139+00:00",
       "last_success_at": "2026-11-02T02:08:24.634628+00:00",
       "last_error": "Big C download failed: HTTP 403"
     },
     "lotus": {
       "status": "fresh",
       "record_count": 12,
-      "last_attempt_at": "2026-12-04T11:27:05.425902+00:00",
-      "last_success_at": "2026-12-04T11:27:05.425902+00:00",
+      "last_attempt_at": "2026-12-05T04:06:28.122139+00:00",
+      "last_success_at": "2026-12-05T04:06:28.122139+00:00",
       "last_error": null
     },
     "cjmore": {
