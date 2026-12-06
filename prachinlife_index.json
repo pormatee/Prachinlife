@@ -1,10 +1,10 @@
 [
   {
     "schema_version": "1.1",
-    "id": "lotus-ad8a200c3bd2a391",
+    "id": "lotus-d73d28f99130db36",
     "content_type": "deal",
     "original_type": "campaign",
-    "title": "ฟรี! ไอศกรีม Soft Serve 1 โคน 5 ธ.ค. 69 วันเดียวเท่านั้น",
+    "title": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
     "summary": "แคมเปญหรือโปรโมชั่นจาก Lotus's",
     "category": "shopping",
     "tags": [
@@ -37,10 +37,10 @@
       "type": "official_promotion",
       "verified": true
     },
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612040846477458.webp",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp",
     "published_at": null,
     "expires_at": null,
-    "collected_at": "2026-12-05T04:06:28.121821+00:00",
+    "collected_at": "2026-12-06T03:43:10.710639+00:00",
     "metadata": {
       "old_price": 0,
       "new_price": 0,
