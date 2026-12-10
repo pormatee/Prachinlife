@@ -70,6 +70,16 @@
     "collected_at": "2026-08-15T14:00:44.294306+07:00"
   },
   {
+    "source_id": "lotus-5625c569ec2685bf",
+    "source_provider": "lotus",
+    "source_page": "https://my.lotuss.com/promotions/th",
+    "title": "ปีใหม่นี้ นำกระเป๋ากลับมาช้อป รับคอยน์เพิ่ม! ถึงสิ้นปี",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612091018259451.webp",
+    "destination_url": null,
+    "raw_type": "campaign",
+    "collected_at": "2026-12-10T11:06:34.026100+00:00"
+  },
+  {
     "source_id": "lotus-d27837af365be414",
     "source_provider": "lotus",
     "source_page": "https://my.lotuss.com/promotions/th",
@@ -108,15 +118,5 @@
     "destination_url": null,
     "raw_type": "campaign",
     "collected_at": "2026-12-01T11:32:05.840258+00:00"
-  },
-  {
-    "source_id": "lotus-d73d28f99130db36",
-    "source_provider": "lotus",
-    "source_page": "https://my.lotuss.com/promotions/th",
-    "title": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp",
-    "destination_url": null,
-    "raw_type": "campaign",
-    "collected_at": "2026-12-06T03:43:10.710639+00:00"
   }
 ]

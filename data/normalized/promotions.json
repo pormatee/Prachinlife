@@ -1,15 +1,15 @@
 [
   {
-    "id": "lotus-d73d28f99130db36",
+    "id": "lotus-5625c569ec2685bf",
     "promotion_type": "campaign",
-    "title": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
+    "title": "ปีใหม่นี้ นำกระเป๋ากลับมาช้อป รับคอยน์เพิ่ม! ถึงสิ้นปี",
     "merchant": "Lotus's",
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612091018259451.webp",
     "source_url": "https://my.lotuss.com/promotions/th",
     "source": "My Lotus's Official",
     "source_type": "official_promotion",
     "verified": true,
-    "collected_at": "2026-12-06T03:43:10.710639+00:00",
+    "collected_at": "2026-12-10T11:06:34.026100+00:00",
     "location_scope": "national",
     "country": "TH",
     "province": null,
@@ -17,14 +17,14 @@
     "subdistrict": null,
     "branch_name": null,
     "store": "Lotus's",
-    "product": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
+    "product": "ปีใหม่นี้ นำกระเป๋ากลับมาช้อป รับคอยน์เพิ่ม! ถึงสิ้นปี",
     "old_price": 0,
     "new_price": 0,
     "expiry": "ตรวจสอบรายละเอียดจาก Lotus's",
     "branch": "Lotus's / ตรวจสอบสาขาที่ร่วมรายการ",
     "category": "แคมเปญโปรโมชั่น",
     "urgent": false,
-    "image": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp"
+    "image": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612091018259451.webp"
   },
   {
     "id": "lotus-d27837af365be414",

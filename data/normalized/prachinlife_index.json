@@ -1,10 +1,10 @@
 [
   {
     "schema_version": "1.1",
-    "id": "lotus-d73d28f99130db36",
+    "id": "lotus-5625c569ec2685bf",
     "content_type": "deal",
     "original_type": "campaign",
-    "title": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
+    "title": "ปีใหม่นี้ นำกระเป๋ากลับมาช้อป รับคอยน์เพิ่ม! ถึงสิ้นปี",
     "summary": "แคมเปญหรือโปรโมชั่นจาก Lotus's",
     "category": "shopping",
     "tags": [
@@ -37,10 +37,10 @@
       "type": "official_promotion",
       "verified": true
     },
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612091018259451.webp",
     "published_at": null,
     "expires_at": null,
-    "collected_at": "2026-12-06T03:43:10.710639+00:00",
+    "collected_at": "2026-12-10T11:06:34.026100+00:00",
     "metadata": {
       "old_price": 0,
       "new_price": 0,
