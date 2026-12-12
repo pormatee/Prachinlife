@@ -1,8 +1,8 @@
 {
   "source": "lotus",
   "status": "fresh",
-  "last_attempt_at": "2026-12-11T11:56:06.500888+00:00",
-  "last_success_at": "2026-12-11T11:56:06.500888+00:00",
+  "last_attempt_at": "2026-12-12T12:11:06.236204+00:00",
+  "last_success_at": "2026-12-12T12:11:06.236204+00:00",
   "record_count": 12,
   "last_error": null,
   "previous_status": "fresh"
