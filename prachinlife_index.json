@@ -1,10 +1,10 @@
 [
   {
     "schema_version": "1.1",
-    "id": "lotus-d73d28f99130db36",
+    "id": "lotus-47d650ea5a847fe2",
     "content_type": "deal",
     "original_type": "campaign",
-    "title": "คัดพิเศษผลไม้นำเข้าประจำสัปดาห์ คัดสรรความสดใหม่จากทั่วโลก!",
+    "title": "ลุ้นเที่ยวต้าหลี่-ลี่เจียง 5 วัน 4 คืน Feel Like SANTORINI กับ Dutchie Greek Style",
     "summary": "แคมเปญหรือโปรโมชั่นจาก Lotus's",
     "category": "shopping",
     "tags": [
@@ -37,10 +37,10 @@
       "type": "official_promotion",
       "verified": true
     },
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612041113053751.webp",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612161119050193.webp",
     "published_at": null,
     "expires_at": null,
-    "collected_at": "2026-12-13T09:54:55.590590+00:00",
+    "collected_at": "2026-12-17T03:03:03.255946+00:00",
     "metadata": {
       "old_price": 0,
       "new_price": 0,
