@@ -60,6 +60,16 @@
     "collected_at": "2026-08-15T14:00:44.294306+07:00"
   },
   {
+    "source_id": "lotus-7dee6bae997f7d38",
+    "source_provider": "lotus",
+    "source_page": "https://my.lotuss.com/promotions/th",
+    "title": "ผลไม้ GI รสชาติเฉพาะถิ่นทั่วไทย จากเกษตรกรไทย",
+    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202612240912336023.webp",
+    "destination_url": null,
+    "raw_type": "campaign",
+    "collected_at": "2026-12-25T02:54:29.810209+00:00"
+  },
+  {
     "source_id": "lotus-1085211bdd54789b",
     "source_provider": "lotus",
     "source_page": "https://my.lotuss.com/promotions/th",
@@ -108,15 +118,5 @@
     "destination_url": null,
     "raw_type": "campaign",
     "collected_at": "2026-11-25T05:15:24.304248+00:00"
-  },
-  {
-    "source_id": "lotus-4d8136b167e89eb9",
-    "source_provider": "lotus",
-    "source_page": "https://my.lotuss.com/promotions/th",
-    "title": "ประกาศรายชื่อผู้โชคดีที่เข้าร่วมได้รับ 50 โลตัสคอยน์ ประจำเดือน ตุลาคม",
-    "image_url": "https://pvc-59e770c8-2cb3-44f2-ae48-15e1acc03f35.ams3.digitaloceanspaces.com/images/202611190958345887.webp",
-    "destination_url": null,
-    "raw_type": "campaign",
-    "collected_at": "2026-11-20T03:52:59.265997+00:00"
   }
 ]
